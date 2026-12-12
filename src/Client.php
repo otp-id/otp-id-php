@@ -118,7 +118,7 @@ final class Client
      * mobile apps.
      *
      * $amount is the credit package in rupiah. The server accepts exactly:
-     * 10000, 100000, 500000, 1000000, 2000000. $paymentMethodId selects
+     * 10000, 100000, 500000, 1000000, 2000000, 5000000. $paymentMethodId selects
      * the payment method for the invoice.
      */
     public function createTopup(int $amount, int $paymentMethodId): TopupResult

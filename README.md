@@ -171,7 +171,7 @@ then pass the completed digits to `verifyOtp()`.
 $acc = $client->account();
 echo "balance: {$acc->saldo}\n";
 
-$topup = $client->createTopup(100000, 3); // 10000 | 100000 | 500000 | 1000000 | 2000000
+$topup = $client->createTopup(100000, 3); // 10000 | 100000 | 500000 | 1000000 | 2000000 | 5000000
 echo "pay at: {$topup->paymentUrl}\n";
 ```
 

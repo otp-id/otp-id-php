@@ -470,7 +470,7 @@ final class EndpointsTest extends TestCase
     {
         $transport = new FakeTransport(
             400,
-            '{"success":false,"data":null,"error":{"code":"VALIDATION_ERROR","message":"amount must be one of 10000, 100000, 500000, 1000000, 2000000"}}'
+            '{"success":false,"data":null,"error":{"code":"VALIDATION_ERROR","message":"amount must be one of 10000, 100000, 500000, 1000000, 2000000, 5000000"}}'
         );
         $client = new Client('test-key', ['transport' => $transport]);
 
